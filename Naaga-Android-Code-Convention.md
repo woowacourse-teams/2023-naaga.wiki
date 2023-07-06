@@ -14,6 +14,7 @@
 ### ID
 _prefix_where_description_
 ```
+ex)
 tv_home_title
 et_myPage_nickName
 ```
@@ -30,6 +31,19 @@ CheckBox | cb
 Switch | switch
 Progressbar | pb
 ... | ...
+<br>
 
 ### Drawable
-
+```
+ex)
+ic_home
+img_profile
+rect_whiteffffff_radius20_stroke3
+oval_black000000
+```
+Drawable | Naming
+-- | --
+Icon | ic_description
+Image | img_description
+Shape | shape_color_radius_stroke
+<br>
