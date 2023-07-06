@@ -1,6 +1,7 @@
 # 기술 스택
 * MVVM or MVP
-* [KakaoMap api](https://apis.map.kakao.com/android/guide/)
+* [Kakao Login](https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api)
+* [Kakao Map](https://apis.map.kakao.com/android/guide/)
 * [Retrofit](https://square.github.io/retrofit/)
 * [Lottie](https://github.com/airbnb/lottie-android/)
 <br>
