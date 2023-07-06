@@ -47,3 +47,15 @@ Icon | ic_description
 Image | img_description
 Shape | shape_color_radius_stroke
 <br>
+
+### Dimension
+what_description
+```
+margin_large
+margin_medium
+padding_small
+```
+<br>
+
+### Strings
+의논 필요
