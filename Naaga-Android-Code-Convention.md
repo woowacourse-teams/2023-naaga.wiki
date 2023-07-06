@@ -1,0 +1,35 @@
+# 기술 스택
+* MVVM or MVP
+* [KakaoMap api](https://apis.map.kakao.com/android/guide/)
+* [Retrofit](https://square.github.io/retrofit/)
+* [Lottie](https://github.com/airbnb/lottie-android/)
+<br>
+
+# sdk 버전
+* minSdk: Android 10(API수준 29)
+<br>
+
+# 코드 컨벤션
+## Resource Naming Convention
+### ID
+_prefix_where_description_
+```
+tv_home_title
+et_myPage_nickName
+```
+View | Prefix
+-- | --
+TextView | tv
+ImageView | iv
+EditText | et
+ContraintLayout | cl
+RecyclerView | rv
+ScrollView | sv
+NestedScrollView | nsv
+CheckBox | cb
+Switch | switch
+Progressbar | pb
+... | ...
+
+### Drawable
+
