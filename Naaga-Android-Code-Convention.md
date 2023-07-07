@@ -1,7 +1,11 @@
 # 기술 스택
-* MVVM or MVP
+### 외부 라이브러리 및 api
 * [Kakao Login](https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api)
+> 안드로이드에서는 카카오, 네이버, 구글 로그인을 많이 사용합니다.<br>
+> 저희 서비스의 타겟을 우선 대한민국으로 한정했기 때문에 셋 중 한국인에게 가장 친숙하고 많이 쓰이는 서비스인 카카오를 선택하였습니다.
 * [Kakao Map](https://apis.map.kakao.com/android/guide/)
+> 한국에서 지도 api를 사용할 때 네이버 지도와 카카오 맵 api를 주로 사용합니다.<br>
+> 저희는 제한된 기간 내에 기능을 구현하기 위해 팀원이 사용해본 경험이 있어 비교적 친숙한 카카오 맵 api를 사용하게 되었습니다.
 * [Retrofit](https://square.github.io/retrofit/)
 * [Lottie](https://github.com/airbnb/lottie-android/)
 <br>
