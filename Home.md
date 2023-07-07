@@ -2,8 +2,8 @@
 
 ## 팀 문화
 
-#### [나아가 사용 설명서](https://github.com/woowacourse-teams/2023-naaga/wiki/%EB%82%98%EC%95%84%EA%B0%80-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
+#### [😀 나아가 사용 설명서](https://github.com/woowacourse-teams/2023-naaga/wiki/%EB%82%98%EC%95%84%EA%B0%80-%EC%82%AC%EC%9A%A9-%EC%84%A4%EB%AA%85%EC%84%9C)
 
-#### [나아가는 방법(그라운드 룰)]()
+#### [🏃‍♂️ 나아가는 방법(그라운드 룰)]()
 
 #### [6/30 - 킥오프 미팅](https://github.com/woowacourse-teams/2023-naaga/wiki/%ED%82%A5%EC%98%A4%ED%94%84-%EB%AF%B8%ED%8C%85)
