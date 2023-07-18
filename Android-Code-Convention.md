@@ -8,7 +8,7 @@
 <br>
 
 # sdk 버전
-* minSdk: Android 10(API수준 29)
+* minSdk: Android 9(API수준 28)
 <br>
 
 # 코드 컨벤션
@@ -51,11 +51,13 @@ Shape | shape_color_radius_stroke
 <br>
 
 ### Dimension
-what_description
+where_description_what
 ```
-margin_large
-margin_medium
-padding_small
+// 공통된 margin/padding은 where를 space로 사용
+<dimen name="space_default_medium">12dp</dimen>
+
+// 특정 뷰에만 사용되는 경우
+<dimen name="mypage_start_margin">30dp</dimen>
 ```
 <br>
 
