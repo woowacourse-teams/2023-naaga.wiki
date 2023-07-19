@@ -51,7 +51,7 @@ Shape | shape_color_radius_stroke
 <br>
 
 ### colors
-description_color
+_description_color_
 ```
 <color name="main_purple">#FFD4A5E4</color>
 ```
