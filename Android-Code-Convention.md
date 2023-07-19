@@ -40,7 +40,7 @@ Progressbar | pb
 ex)
 ic_home
 img_profile
-rect_whiteffffff_radius20_stroke3
+rect_purple_main_radius_small_stroke3
 oval_black000000
 ```
 Drawable | Naming
@@ -48,6 +48,13 @@ Drawable | Naming
 Icon | ic_description
 Image | img_description
 Shape | shape_color_radius_stroke
+<br>
+
+### colors
+description_color
+```
+<color name="main_purple">#FFD4A5E4</color>
+```
 <br>
 
 ### Dimension
@@ -58,8 +65,20 @@ where_description_what
 
 // 특정 뷰에만 사용되는 경우
 <dimen name="mypage_start_margin">30dp</dimen>
+
+// radius는 세가지
+<dimen name="radius_small">12</dimen>
+<dimen name="radius_medium">24</dimen>
+<dimen name="radius_large">36</dimen>
 ```
 <br>
 
 ### Strings
-의논 필요
+where_description
+```
+// 공통
+<string name="all_begin_adventure">모험 시작</string>
+
+// 특정 뷰
+<string name="myPage_setting">내 설정</string>
+```
