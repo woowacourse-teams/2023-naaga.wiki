@@ -58,7 +58,7 @@ description_color
 <br>
 
 ### Dimension
-where_description_what
+_where_description_what_
 ```
 // 공통된 margin/padding은 where를 space로 사용
 <dimen name="space_default_medium">12dp</dimen>
@@ -74,7 +74,7 @@ where_description_what
 <br>
 
 ### Strings
-where_description
+_where_description_
 ```
 // 공통
 <string name="all_begin_adventure">모험 시작</string>
