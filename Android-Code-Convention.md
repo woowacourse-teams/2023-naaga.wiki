@@ -1,4 +1,4 @@
-# 기술 스택
+# 📱 기술 스택
 ### 외부 라이브러리 및 api
 * [Naver Map](https://navermaps.github.io/android-map-sdk/guide-ko/1.html)
 > 한국에서 지도 api를 사용할 때 네이버 지도와 카카오 맵 api를 주로 사용합니다.<br>
@@ -60,7 +60,7 @@
 
 <br>
 
-# sdk 버전
+# 🎯 sdk 버전
 * targetSdk: Android 13 (API 수준 33)
 * minSdk: Android 9(API 수준 28)
 > * 이유 <br>
@@ -72,7 +72,7 @@
 
 <br>
 
-# 코드 컨벤션
+# ✅ 코드 컨벤션
 ## Resource Naming Convention
 ### ID
 _prefix_where_description_
