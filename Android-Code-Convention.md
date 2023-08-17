@@ -10,7 +10,8 @@
 > 저희 서비스의 타겟을 우선 대한민국으로 한정했기 때문에 셋 중 한국인에게 가장 친숙하고 많이 쓰이는 서비스인 카카오를 사용합니다.
 > `implementation "com.kakao.sdk:v2-user:2.15.0"`
 * [Lottie](https://github.com/airbnb/lottie-android/)
-> 로딩 중인 화면에서 사용자에게 친숙하고 재미를 줄 수 있는 UI를 주기 위해 사용합니다. 
+> 로딩 중인 화면에서 사용자에게 친숙하고 재미를 줄 수 있는 UI를 주기 위해 사용합니다. <br>
+> `implementation "com.airbnb.android:lottie:6.1.0"`
 * [Glide](https://bumptech.github.io/glide/)
 > 서버에서 받은 목적지의 사진을 띄우기 위해 사용합니다. <br>
 > `implementation 'com.github.bumptech.glide:glide:4.15.1'`
