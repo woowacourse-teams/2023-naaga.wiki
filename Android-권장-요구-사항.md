@@ -9,7 +9,7 @@ APK를 추출하여 Firebase에 올리면 등록된 테스터가 해당 APK를 �
 <br>
 하지만 추후 데모 APK 배포 방식을 PlayStore 내부테스트로 변경했습니다.
 APK 파일을 직접 다운 받아 설치하는 방식보다 PlayStore에서 바로 설치할 수 있는 점이 장점이라고 생각됐기 때문입니다.
-[당시 진행했던 테스트 링크](https://play.google.com/apps/internaltest/4701303305491959301)<br>
+[당시 진행했던 테스트 링크](https://play.google.com/apps/internaltest/4701303305491959301)
 <br>
 그러므로 향후 데모 APK 배포는 PlayStore 내부테스트로 진행하게 될 예정입니다.<br>
 <br>
