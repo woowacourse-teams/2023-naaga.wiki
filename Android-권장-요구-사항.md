@@ -73,7 +73,6 @@ buildTypes {
 하지만 난독화를 하면 안 되는 파일들도 존재하는데요, 해당 파일들을 proguard-rules.pro 파일에서 제외해줍니다.
 저희는 외부 라이브러리인 `kakao sdk`, `OkHttp3`, `Retrofit2`, `Glide`에 대해서 처리를 해주었습니다.<br>
 <br>
-<br>
 
 ### 🔢시멘틱 버저닝
 저희는 아래와 같은 형식으로 버전을 기록하고 있습니다.
