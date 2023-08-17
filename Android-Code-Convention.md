@@ -2,7 +2,7 @@
 ### 외부 라이브러리 및 api
 * [Naver Map](https://navermaps.github.io/android-map-sdk/guide-ko/1.html)
 > 한국에서 지도 api를 사용할 때 네이버 지도와 카카오 맵 api를 주로 사용합니다.<br>
-> 그 중 커스텀 마커, 원, 폴리라인 등에서 카카오보다 네이버의 UI가 더 예쁘다고 생각되어 네이버를 사용합니다. <br>
+> 저희 나아가는 그 중 커스텀 마커, 원, 폴리라인 등에서 카카오보다 네이버의 UI가 더 예쁘다고 생각되어 네이버를 사용합니다. <br>
 > `implementation("com.naver.maps:map-sdk:3.12.0")`<br>
 > `api 'com.google.android.gms:play-services-location:19.0.1'`
 * [Kakao Login](https://developers.kakao.com/docs/latest/ko/kakaologin/rest-api)
