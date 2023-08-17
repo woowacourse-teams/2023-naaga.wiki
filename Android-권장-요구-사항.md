@@ -19,7 +19,7 @@ APK 파일을 직접 다운 받아 설치하는 방식보다 PlayStore에서 바
 저희는 도메인 테스트와 뷰모델 테스트를 고려했지만 시간 상의 문제로 뷰모델 테스트는 진행하지 못했습니다.
 그래서 도메인 유닛 테스트만 진행하였습니다.<br>
 <br>
-github action을 통해 테스트 검사를 자동화 시켰으며 [yml파일](https://github.com/woowacourse-teams/2023-naaga/blob/dev/.github/workflows/android_ci.yml)에 규칙이 작성되어있습니다.
+github action을 통해 테스트 검사를 자동화 시켰으며 [yml파일](https://github.com/woowacourse-teams/2023-naaga/blob/dev/.github/workflows/android_ci.yml) 에 규칙이 작성되어있습니다.
 도메인 유닛 테스트뿐만 아니라 ktlint, 빌드 테스트 또한 자동화 시켰습니다.
 검사는 각 `feature` 브랜치에서 `develop` 브랜치로 pull request를 생성했을 때 발생합니다.<br>
 <br>
