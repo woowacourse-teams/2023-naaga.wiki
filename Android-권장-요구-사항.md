@@ -11,6 +11,7 @@ APK를 추출하여 Firebase에 올리면 등록된 테스터가 해당 APK를 �
 APK 파일을 직접 다운 받아 설치하는 방식보다 PlayStore에서 바로 설치할 수 있는 점이 장점이라고 생각됐기 때문입니다.
 [당시 진행했던 테스트 링크](https://play.google.com/apps/internaltest/4701303305491959301)
 <br>
+<br>
 그러므로 향후 데모 APK 배포는 PlayStore 내부테스트로 진행하게 될 예정입니다.<br>
 <br>
 <br>
@@ -50,6 +51,7 @@ github action을 통해 테스트 검사를 자동화 시켰으며 [yml파일](h
 <img width="600" alt="image (7)" src="https://github.com/woowacourse-teams/2023-naaga/assets/83613106/e97a31c3-b6e8-41eb-b002-37b602fbeac3">
 <br>
 <br>
+
 # 📌 4차 권장 요구사항
 ### 난독화
 나아가 안드로이드 팀은 proguard를 통해 난독화를 진행했습니다.
@@ -71,6 +73,7 @@ buildTypes {
 저희는 외부 라이브러리인 `kakao sdk`, `OkHttp3`, `Retrofit2`, `Glide`에 대해서 처리를 해주었습니다.<br>
 <br>
 <br>
+
 ### 시멘틱 버저닝
 저희는 아래와 같은 형식으로 버전을 기록하고 있습니다.
 ```
