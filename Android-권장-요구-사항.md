@@ -69,7 +69,7 @@ buildTypes {
 ```
 <br>
 <br>
-하지만 난독화를 하면 안 되는 파일들도 존재하는데요, 해당 파일들을 proguard-rules.pro 파일에서 제외해줍니다.
+하지만 난독화를 하면 안 되는 파일들도 존재하는데요, 해당 파일들을 [proguard-rules.pro 파일](https://github.com/woowacourse-teams/2023-naaga/blob/dev/android/app/proguard-rules.pro)에서 제외해줍니다.
 저희는 외부 라이브러리인 `kakao sdk`, `OkHttp3`, `Retrofit2`, `Glide`에 대해서 처리를 해주었습니다.<br>
 <br>
 
