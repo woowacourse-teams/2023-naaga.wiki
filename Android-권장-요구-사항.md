@@ -69,7 +69,7 @@ buildTypes {
 ```
 <br>
 <br>
-하지만 난독화를 하면 안 되는 파일들도 존재하는데요, 해당 파일들을 [proguard-rules.pro 파일](https://github.com/woowacourse-teams/2023-naaga/blob/dev/android/app/proguard-rules.pro)에서 제외해줍니다.
+하지만 난독화를 하면 안 되는 파일들도 존재하는데요, 해당 파일들을 [proguard 파일](https://github.com/woowacourse-teams/2023-naaga/blob/dev/android/app/proguard-rules.pro)에서 제외해줍니다.
 저희는 외부 라이브러리인 `kakao sdk`, `OkHttp3`, `Retrofit2`, `Glide`에 대해서 처리를 해주었습니다.<br>
 <br>
 
@@ -82,7 +82,8 @@ Major.Minor.Patch (ex 1.0.0)
 * 이전 버전과 호환되는 버그 픽스의 경우 Patch를 증가시킵니다.
 * 이전 버전과 호환되는 새로운 기능의 경우 Minor를 증가시킵니다. (Patch를 0으로 변경)
 * 이전 버전과 호환되지 않는 변경의 경우 Major를 증가시킵니다. (Minor와 Patch를 0으로 변경)
-<br><br>
+
+<br>
 [현재 버전](https://github.com/woowacourse-teams/2023-naaga/blob/dev/android/app/build.gradle#L22)
 <br>
 <br>
