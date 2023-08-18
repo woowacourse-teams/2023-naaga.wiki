@@ -81,7 +81,8 @@ Major.Minor.Patch (ex 1.0.0)
 
 * 이전 버전과 호환되는 버그 픽스의 경우 Patch를 증가시킵니다.
 * 이전 버전과 호환되는 새로운 기능의 경우 Minor를 증가시킵니다. (Patch를 0으로 변경)
-* 이전 버전과 호환되지 않는 변경의 경우 Major를 증가시킵니다. (Minor와 Patch를 0으로 변경)<br>
+* 이전 버전과 호환되지 않는 변경의 경우 Major를 증가시킵니다. (Minor와 Patch를 0으로 변경)
+<br><br>
 [현재 버전](https://github.com/woowacourse-teams/2023-naaga/blob/dev/android/app/build.gradle#L22)
 <br>
 <br>
